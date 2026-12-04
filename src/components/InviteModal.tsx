@@ -47,6 +47,7 @@ export default function InviteModal({
   useEffect(() => {
     if (isOpen && user) {
       setFetchingFriends(true);
+      setSelectedFriendId('');
       fetch('/api/friends')
         .then((res) => res.json())
         .then((data) => {
